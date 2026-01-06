@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بازی Balabaan</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="game-container">
+    <header>
+      <div id="logo">
+        <h1>بالابان</h1>
+        <p id="slogan">به دنبال آینده‌ای فراتر از بازی</p>
+      </div>
+      <div id="user-info">
+        <span id="user-name">مهمان</span>
+        <div id="time-info">
+          <p id="current-date">تاریخ: </p>
+          <p id="gold-price">قیمت طلا: </p>
+        </div>
+      </div>
+    </header>
+
+    <div id="question">
+      <h2>ریشه کلمه چیست؟</h2>
+      <p id="word">زبان</p>
+    </div>
+
+    <div id="options">
+      <button class="option" onclick="checkAnswer('زبان')">زبان</button>
+      <button class="option" onclick="checkAnswer('زبان‌شناسی')">زبان‌شناسی</button>
+      <button class="option" onclick="checkAnswer('زبان‌آموز')">زبان‌آموز</button>
+      <button class="option" onclick="checkAnswer('زبان‌آموزی')">زبان‌آموزی</button>
+    </div>
+
+    <div id="result"></div>
+    <div id="timer">
+      <p>زمان باقی‌مانده: <span id="time-left">30</span> ثانیه</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script src="gold-price.js"></script>
+</body>
+</html>
